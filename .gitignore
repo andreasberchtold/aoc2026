@@ -1,0 +1,15 @@
+# Build output
+build/
+out/
+
+# Puzzle inputs - Advent of Code asks you not to publish them
+inputs/*
+!inputs/.gitkeep
+
+# Personal CMake settings (e.g. your Qt path)
+CMakeUserPresets.json
+
+# Editor / OS
+.vs/
+*.user
+.DS_Store
